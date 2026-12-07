@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 7,
-    "name": "0.2.3",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-7.bin",
-    "sha256": "a474a4aee6811b955ba006839231a2f5ea4809cb65a187ead0bbc33f76ae6b82",
-    "size": 1750256,
-    "notes": "Uspávanie podľa riadiacej jednotky (motor vypnutý 90 s), nie podľa napätia. Zobudí sa pri naštartovaní (nad 13,3 V). Počas aktualizácie nikdy nezaspí a nečíta auto. Plynulejšie údaje v telefóne pri zapnutom displeji."
+    "version": 8,
+    "name": "0.2.4",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-8.bin",
+    "sha256": "2f03c0a6558ea518785b444474d2882e455b0d2dd532b8a89921bb5f992a35a4",
+    "size": 1750240,
+    "notes": "Modrá LED na jednotke svieti, keď je jednotka hore, a zhasne, keď zaspí. Uspávanie podľa riadiacej jednotky, počas aktualizácie nezaspí."
   },
   "display": {
     "version": 11,
