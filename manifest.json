@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 4,
-    "name": "0.2.0",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-4.bin",
-    "sha256": "c43d6f63d154b5cf34df396ec3dc04d56a6e3e6b2aa0564af47fdcf85b79a024",
-    "size": 1749728,
-    "notes": "Záznam uspávania: appka v Stave ukáže napätie batérie, kedy jednotka zaspala, ako dlho spala a pri akom napätí sa zobudila."
+    "version": 5,
+    "name": "0.2.1",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-5.bin",
+    "sha256": "9064f831338bc72f03fcd5a3bebdcccade921cc77e4a18718eb50ad68272d673",
+    "size": 1750176,
+    "notes": "Plynulejšie údaje v telefóne a menej odpájania, keď je pripojený aj displej (rádio prednostne pre Bluetooth). Záznam uspávania a napätie batérie v Stave."
   },
   "display": {
     "version": 10,
