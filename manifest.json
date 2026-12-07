@@ -8,11 +8,11 @@
     "notes": "Modrá LED na jednotke svieti, keď je jednotka hore, a zhasne, keď zaspí. Uspávanie podľa riadiacej jednotky, počas aktualizácie nezaspí."
   },
   "display": {
-    "version": 12,
-    "name": "0.1.6",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-12.bin",
-    "sha256": "274ec2c91413aae2085b55457f39649ad27d0b39782b277d706913a9a73a73df",
-    "size": 1367840,
-    "notes": "Plynulejší displej: obrazovka ide pri švihnutí za prstom, až 60 snímok za sekundu, jemnejší pohyb ručičiek. Švih sa už nestratí ani pri mape či fotke. Mapa bez stopy za autom."
+    "version": 13,
+    "name": "0.1.7",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-13.bin",
+    "sha256": "8436bcf4056fdbc96ce1a0d0260232a35b184d6b1100e8e19c0eed16b51286fb",
+    "size": 1406496,
+    "notes": "Plynulý displej: 60 snímok za sekundu (predtým 28), obrazovka ide za prstom, jemnejšia ručička. Švih sa už nestratí."
   }
 }
