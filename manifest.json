@@ -8,11 +8,11 @@
     "notes": "Spoľahlivejšia aktualizácia cez Bluetooth, rozpoznanie auta podľa VIN, nový názov MojeAuto."
   },
   "display": {
-    "version": 5,
-    "name": "0.1.0",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-5.bin",
-    "sha256": "c3b8831cebd85f31721ecc2186ca8e4af37df7a07015aff814139a3f2680e8c8",
-    "size": 1366752,
-    "notes": "Úvodná fotka alebo video, fotky na pozadí obrazoviek, animácie pri prepínaní, spoľahlivejšie nahrávanie, nový názov MojeAuto."
+    "version": 6,
+    "name": "0.1.1",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-6.bin",
+    "sha256": "457a3bb469fc9996fd792d4047ffee9e6714ef4e308e032521b92ccdbf0b2066",
+    "size": 1366848,
+    "notes": "Bodka dole ukazuje spojenie s jednotkou v aute (červená = bez dát, zelená po spojení). Úvodná animácia len pri zapnutí alebo z appky."
   }
 }
