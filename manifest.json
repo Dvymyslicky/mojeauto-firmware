@@ -1,6 +1,7 @@
 {
   "c3": {
     "version": 3,
+    "name": "0.1.0",
     "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-3.bin",
     "sha256": "7d4f5458cf6b7d304670857282707e7162dc149b536f044a314d0541834d6bbe",
     "size": 1749072,
@@ -8,6 +9,7 @@
   },
   "display": {
     "version": 5,
+    "name": "0.1.0",
     "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-5.bin",
     "sha256": "c3b8831cebd85f31721ecc2186ca8e4af37df7a07015aff814139a3f2680e8c8",
     "size": 1366752,
