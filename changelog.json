@@ -1,0 +1,58 @@
+{
+  "c3": [
+    {"version": 9, "name": "0.2.5", "date": "2026-12-07", "items": [
+      "Opravené krátke výpadky údajov v telefóne, ktoré sa opakovali zhruba každých 30 sekúnd."
+    ]},
+    {"version": 8, "name": "0.2.4", "date": "2026-12-07", "items": [
+      "Modrá kontrolka na jednotke svieti, keď je jednotka zapnutá, a zhasne, keď zaspí."
+    ]},
+    {"version": 7, "name": "0.2.3", "date": "2026-12-07", "items": [
+      "Počas aktualizácie jednotka nikdy nezaspí, aktualizácia sa už nezasekne."
+    ]},
+    {"version": 6, "name": "0.2.2", "date": "2026-12-07", "items": [
+      "Jednotka zaspí 90 sekúnd po vypnutí motora a zobudí sa pri naštartovaní – nevybíja batériu.",
+      "Plynulejšie údaje v telefóne, keď je zapnutý aj displej."
+    ]},
+    {"version": 5, "name": "0.2.1", "date": "2026-12-07", "items": [
+      "Menej odpájania telefónu, keď je pripojený aj displej."
+    ]},
+    {"version": 4, "name": "0.2.0", "date": "2026-12-07", "items": [
+      "V appke v Stave vidíš napätie batérie a kedy jednotka zaspala a zobudila sa."
+    ]},
+    {"version": 3, "name": "0.1.0", "date": "2026-12-07", "items": [
+      "Spoľahlivejšia aktualizácia cez Bluetooth.",
+      "Jednotka rozpozná auto podľa VIN.",
+      "Nový názov MojeAuto."
+    ]}
+  ],
+  "display": [
+    {"version": 14, "name": "0.1.8", "date": "2026-12-07", "items": [
+      "Ukážkový režim: podrž prst na displeji 5 sekúnd a spustí sa simulácia jazdy. Ďalších 5 sekúnd ju vypne."
+    ]},
+    {"version": 13, "name": "0.1.7", "date": "2026-12-07", "items": [
+      "Dvakrát plynulejší obraz – 60 snímok za sekundu.",
+      "Obrazovka pri prepínaní ide za prstom, ručičky sa hýbu jemnejšie."
+    ]},
+    {"version": 12, "name": "0.1.6", "date": "2026-12-07", "items": [
+      "Prepnutie obrazovky švihnutím sa už nestratí."
+    ]},
+    {"version": 11, "name": "0.1.5", "date": "2026-12-07", "items": [
+      "Mapa bez stopy za autom – celá trasa je v appke v Jazdách."
+    ]},
+    {"version": 9, "name": "0.1.4", "date": "2026-12-07", "items": [
+      "Nápis MojeAuto pri zapnutí."
+    ]},
+    {"version": 8, "name": "0.1.3", "date": "2026-12-07", "items": [
+      "Displej ukazuje priebeh aktualizácie aj nahrávania fotky.",
+      "Úvodná animácia sa prehrá len pri zapnutí."
+    ]},
+    {"version": 6, "name": "0.1.1", "date": "2026-12-07", "items": [
+      "Bodka dole ukazuje spojenie s autom: červená = bez údajov, zelená = práve pripojené."
+    ]},
+    {"version": 5, "name": "0.1.0", "date": "2026-12-07", "items": [
+      "Vlastná úvodná fotka alebo video.",
+      "Fotky na pozadí budíkov.",
+      "Animácie pri prepínaní obrazoviek."
+    ]}
+  ]
+}
