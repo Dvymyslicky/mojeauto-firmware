@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 5,
-    "name": "0.2.1",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-5.bin",
-    "sha256": "9064f831338bc72f03fcd5a3bebdcccade921cc77e4a18718eb50ad68272d673",
-    "size": 1750176,
-    "notes": "Plynulejšie údaje v telefóne a menej odpájania, keď je pripojený aj displej (rádio prednostne pre Bluetooth). Záznam uspávania a napätie batérie v Stave."
+    "version": 6,
+    "name": "0.2.2",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-6.bin",
+    "sha256": "228c43ddfe904f2b2ff988e585a3fafef28e295a36d85ade9cf71b584a153bb3",
+    "size": 1750224,
+    "notes": "Uspávanie podľa riadiacej jednotky (motor vypnutý 90 s), nie podľa napätia – batéria po jazde drží okolo 13 V a jednotka by nezaspala. Zobudí sa pri naštartovaní (nad 13,3 V). Plynulejšie údaje v telefóne pri zapnutom displeji."
   },
   "display": {
     "version": 11,
