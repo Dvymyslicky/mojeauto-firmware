@@ -1,0 +1,16 @@
+{
+  "c3": {
+    "version": 3,
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-3.bin",
+    "sha256": "daf3095c49c44027cbb896f4c3ef6d4828109124639b4574096a1c75ebff9d9c",
+    "size": 1749024,
+    "notes": "Spoľahlivejšia aktualizácia cez Bluetooth, rozpoznanie auta podľa VIN, nový názov MojeAuto."
+  },
+  "display": {
+    "version": 4,
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-4.bin",
+    "sha256": "de9f641d03810266a2bcd4f257114274e27d213e0d3cd49a82892ff480aa2106",
+    "size": 1366688,
+    "notes": "Úvodná fotka alebo video, fotky na pozadí obrazoviek, animácie pri prepínaní, nový názov MojeAuto."
+  }
+}
