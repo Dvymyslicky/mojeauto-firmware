@@ -8,11 +8,11 @@
     "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
   },
   "display": {
-    "version": 16,
-    "name": "0.2.0",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-16.bin",
-    "sha256": "6e72d7e67fbce9c384ca88a5508f13050b459ef7b5176c9b4409773353bd9281",
-    "size": 1411680,
-    "notes": "Rýchlejšie aktualizácie: firmvér ide zbalený a rýchlejším Bluetooth spojením Rýchlejšie nahrávanie úvodnej fotky, videa a fotiek na pozadie"
+    "version": 17,
+    "name": "0.2.1",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-17.bin",
+    "sha256": "bdee3dabf82c23b8ac6722be30571eb8d3106949dd1ee765c9ba0989a611006f",
+    "size": 1411760,
+    "notes": "Vlastná farba budíka z palety – presný odtieň aj HEX kód"
   }
 }

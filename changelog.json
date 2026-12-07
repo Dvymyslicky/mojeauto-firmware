@@ -62,6 +62,14 @@
   ],
   "display": [
     {
+      "version": 17,
+      "name": "0.2.1",
+      "date": "2026-12-07",
+      "items": [
+        "Vlastná farba budíka z palety – presný odtieň aj HEX kód"
+      ]
+    },
+    {
       "version": 16,
       "name": "0.2.0",
       "date": "2026-12-07",
