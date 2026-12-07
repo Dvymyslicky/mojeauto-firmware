@@ -8,11 +8,11 @@
     "notes": "Záznam uspávania: appka v Stave ukáže napätie batérie, kedy jednotka zaspala, ako dlho spala a pri akom napätí sa zobudila."
   },
   "display": {
-    "version": 9,
+    "version": 10,
     "name": "0.1.4",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-9.bin",
-    "sha256": "c0df2a11173fe4864de0ed7093587142268aaa9f930ea1b8d887c9ccd203228b",
-    "size": 1366832,
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-10.bin",
+    "sha256": "b47ef8306276ea0de132103d1808c051abcc911d390692a52747c275cf1b9790",
+    "size": 1366848,
     "notes": "Priebeh na displeji pri aktualizácii aj pri nahrávaní fotky. Úvodná animácia sa prehrá len pri zapnutí alebo z appky. Bodka dole ukazuje spojenie s jednotkou v aute (červená = bez dát, zelená po spojení). Nápis MojeAuto namiesto OKTAVIA."
   }
 }
