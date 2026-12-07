@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 3,
-    "name": "0.1.0",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-3.bin",
-    "sha256": "7d4f5458cf6b7d304670857282707e7162dc149b536f044a314d0541834d6bbe",
-    "size": 1749072,
-    "notes": "Spoľahlivejšia aktualizácia cez Bluetooth, rozpoznanie auta podľa VIN, nový názov MojeAuto."
+    "version": 4,
+    "name": "0.2.0",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-4.bin",
+    "sha256": "c43d6f63d154b5cf34df396ec3dc04d56a6e3e6b2aa0564af47fdcf85b79a024",
+    "size": 1749728,
+    "notes": "Záznam uspávania: appka v Stave ukáže napätie batérie, kedy jednotka zaspala, ako dlho spala a pri akom napätí sa zobudila."
   },
   "display": {
     "version": 8,
