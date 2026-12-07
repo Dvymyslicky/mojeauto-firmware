@@ -8,11 +8,11 @@
     "notes": "Plynulejšie údaje v telefóne a menej odpájania, keď je pripojený aj displej (rádio prednostne pre Bluetooth). Záznam uspávania a napätie batérie v Stave."
   },
   "display": {
-    "version": 10,
-    "name": "0.1.4",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-10.bin",
-    "sha256": "b47ef8306276ea0de132103d1808c051abcc911d390692a52747c275cf1b9790",
-    "size": 1366848,
-    "notes": "Priebeh na displeji pri aktualizácii aj pri nahrávaní fotky. Úvodná animácia sa prehrá len pri zapnutí alebo z appky. Bodka dole ukazuje spojenie s jednotkou v aute (červená = bez dát, zelená po spojení). Nápis MojeAuto namiesto OKTAVIA."
+    "version": 11,
+    "name": "0.1.5",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-11.bin",
+    "sha256": "8af87f4d7dd86e6b270925e90289d60a30218dde0732e32c347064f1fcbb3981",
+    "size": 1365984,
+    "notes": "Mapa na displeji bez stopy za autom (trasa je v appke v Jazdách). Nápis MojeAuto, priebeh pri nahrávaní fotky, úvodná animácia len pri zapnutí alebo z appky."
   }
 }
