@@ -62,6 +62,15 @@
   ],
   "display": [
     {
+      "version": 16,
+      "name": "0.2.0",
+      "date": "2026-12-07",
+      "items": [
+        "Rýchlejšie aktualizácie: firmvér ide zbalený a rýchlejším Bluetooth spojením",
+        "Rýchlejšie nahrávanie úvodnej fotky, videa a fotiek na pozadie"
+      ]
+    },
+    {
       "version": 15,
       "name": "0.1.9",
       "date": "2026-12-07",
