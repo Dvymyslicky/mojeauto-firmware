@@ -62,6 +62,16 @@
   ],
   "display": [
     {
+      "version": 19,
+      "name": "0.2.3",
+      "date": "2026-12-07",
+      "items": [
+        "Graf cez celý displej, posledných 5 sekúnd",
+        "Nová obrazovka Graf",
+        "Vlastná farba z palety"
+      ]
+    },
+    {
       "version": 18,
       "name": "0.2.2",
       "date": "2026-12-07",

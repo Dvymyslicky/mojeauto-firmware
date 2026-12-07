@@ -8,11 +8,11 @@
     "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
   },
   "display": {
-    "version": 18,
-    "name": "0.2.2",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-18.bin",
-    "sha256": "cced0e39a61f2dc3e11694931c8a18c7d72111e8b23cd62b2abb23258b13122b",
-    "size": 1414240,
-    "notes": "Nová obrazovka Graf – bežiaca krivka posledných 10 sekúnd ako v appke Vlastná farba z palety"
+    "version": 19,
+    "name": "0.2.3",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-19.bin",
+    "sha256": "359a946c6209da71668f10b002f2ba675fd4fe168d0ca634bde4e3fde4b69ec9",
+    "size": 1413312,
+    "notes": "Graf cez celý displej, posledných 5 sekúnd Nová obrazovka Graf Vlastná farba z palety"
   }
 }
