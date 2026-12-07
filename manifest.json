@@ -1,18 +1,18 @@
 {
   "c3": {
-    "version": 8,
-    "name": "0.2.4",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-8.bin",
-    "sha256": "2f03c0a6558ea518785b444474d2882e455b0d2dd532b8a89921bb5f992a35a4",
-    "size": 1750240,
-    "notes": "Modrá LED na jednotke svieti, keď je jednotka hore, a zhasne, keď zaspí. Uspávanie podľa riadiacej jednotky, počas aktualizácie nezaspí."
+    "version": 9,
+    "name": "0.2.5",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-9.bin",
+    "sha256": "522038ea3ce4c7c98dc0ccdb873ab17b20b203882fd84ee0df2a87d6a598f389",
+    "size": 1750272,
+    "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
   },
   "display": {
-    "version": 13,
-    "name": "0.1.7",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-13.bin",
-    "sha256": "8436bcf4056fdbc96ce1a0d0260232a35b184d6b1100e8e19c0eed16b51286fb",
-    "size": 1406496,
-    "notes": "Plynulý displej: 60 snímok za sekundu (predtým 28), obrazovka ide za prstom, jemnejšia ručička. Švih sa už nestratí."
+    "version": 14,
+    "name": "0.1.8",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-14.bin",
+    "sha256": "38f46fdf905eb019c3fe7d4710293954473ecd9beebe4a99cbf894e61fbcc362",
+    "size": 1406896,
+    "notes": "Vývojársky režim: podrž prst na displeji 5 s – zapne/vypne simuláciu jazdy."
   }
 }
