@@ -1,6 +1,14 @@
 {
   "c3": [
     {
+      "version": 10,
+      "name": "0.2.6",
+      "date": "2026-12-08",
+      "items": [
+        "Modrá LED pri aktualizácii: počas nahrávania bliká, po úspechu 3× rýchlo preblikne, pri chybe 10× rýchlo zabliká"
+      ]
+    },
+    {
       "version": 9,
       "name": "0.2.5",
       "date": "2026-12-07",
@@ -64,7 +72,7 @@
     {
       "version": 19,
       "name": "0.2.3",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "items": [
         "Graf cez celý displej, posledných 5 sekúnd",
         "Nová obrazovka Graf",

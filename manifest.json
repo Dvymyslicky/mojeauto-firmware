@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 9,
-    "name": "0.2.5",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-9.bin",
-    "sha256": "522038ea3ce4c7c98dc0ccdb873ab17b20b203882fd84ee0df2a87d6a598f389",
-    "size": 1750272,
-    "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
+    "version": 10,
+    "name": "0.2.6",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-10.bin",
+    "sha256": "b215026ef78008f95fce3eae5bd5dfe73063824f1ba789f9f8289a4e3a668165",
+    "size": 1750656,
+    "notes": "Modrá LED pri aktualizácii: počas nahrávania bliká, po úspechu 3× rýchlo preblikne, pri chybe 10× rýchlo zabliká"
   },
   "display": {
     "version": 19,
