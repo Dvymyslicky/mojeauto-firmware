@@ -3,9 +3,9 @@
     "version": 6,
     "name": "0.2.2",
     "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-6.bin",
-    "sha256": "228c43ddfe904f2b2ff988e585a3fafef28e295a36d85ade9cf71b584a153bb3",
-    "size": 1750224,
-    "notes": "Uspávanie podľa riadiacej jednotky (motor vypnutý 90 s), nie podľa napätia – batéria po jazde drží okolo 13 V a jednotka by nezaspala. Zobudí sa pri naštartovaní (nad 13,3 V). Plynulejšie údaje v telefóne pri zapnutom displeji."
+    "sha256": "f92b3ffb16c39fb84675642dee359eed1b65474a027440b0f3891b094c32354d",
+    "size": 1750256,
+    "notes": "Uspávanie podľa riadiacej jednotky (motor vypnutý 90 s), nie podľa napätia. Zobudí sa pri naštartovaní (nad 13,3 V). Počas aktualizácie nikdy nezaspí a nečíta auto. Plynulejšie údaje v telefóne pri zapnutom displeji."
   },
   "display": {
     "version": 11,
