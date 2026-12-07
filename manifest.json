@@ -8,11 +8,11 @@
     "notes": "Modrá LED pri aktualizácii: počas nahrávania bliká, po úspechu 3× rýchlo preblikne, pri chybe 10× rýchlo zabliká"
   },
   "display": {
-    "version": 20,
-    "name": "0.2.4",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-20.bin",
-    "sha256": "c9dad75683001d576ab6eefe1d35e9fe73b1af48581785ec1555191f5a81be07",
-    "size": 1413952,
-    "notes": "Meranie rýchlosti nahrávania fotiek a videa Graf cez celý displej, posledných 5 sekúnd Vlastná farba z palety"
+    "version": 21,
+    "name": "0.2.5",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-21.bin",
+    "sha256": "bed5c0a6a79d0d5bd35c1d4f8dcfb5dee29bbaecd90ad1ebcbd7f8129a313c79",
+    "size": 1414688,
+    "notes": "Graf končí na okraji kruhu, plocha pod krivkou až na spodok Meranie rýchlosti nahrávania fotiek a videa Vlastná farba z palety"
   }
 }

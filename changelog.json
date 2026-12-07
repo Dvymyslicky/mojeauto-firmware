@@ -70,6 +70,16 @@
   ],
   "display": [
     {
+      "version": 21,
+      "name": "0.2.5",
+      "date": "2026-12-08",
+      "items": [
+        "Graf končí na okraji kruhu, plocha pod krivkou až na spodok",
+        "Meranie rýchlosti nahrávania fotiek a videa",
+        "Vlastná farba z palety"
+      ]
+    },
+    {
       "version": 20,
       "name": "0.2.4",
       "date": "2026-12-08",
