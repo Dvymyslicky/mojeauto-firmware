@@ -8,11 +8,11 @@
     "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
   },
   "display": {
-    "version": 14,
-    "name": "0.1.8",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-14.bin",
-    "sha256": "38f46fdf905eb019c3fe7d4710293954473ecd9beebe4a99cbf894e61fbcc362",
-    "size": 1406896,
-    "notes": "Vývojársky režim: podrž prst na displeji 5 s – zapne/vypne simuláciu jazdy."
+    "version": 15,
+    "name": "0.1.9",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-15.bin",
+    "sha256": "859501b16f5f906cbc857c9b3884faa8b20ecf35be00b48b65f8c1072ee78591",
+    "size": 1409648,
+    "notes": "Vlastná ručička na budíku: tvar, dĺžka a farba, aj s fotkou Ručička ide plynulo a hodí sa k vlastnej fotke ciferníka Pri ručičke je hodnota dole, aby ju ručička nezakrývala"
   }
 }
