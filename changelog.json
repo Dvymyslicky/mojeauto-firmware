@@ -62,6 +62,15 @@
   ],
   "display": [
     {
+      "version": 18,
+      "name": "0.2.2",
+      "date": "2026-12-07",
+      "items": [
+        "Nová obrazovka Graf – bežiaca krivka posledných 10 sekúnd ako v appke",
+        "Vlastná farba z palety"
+      ]
+    },
+    {
       "version": 17,
       "name": "0.2.1",
       "date": "2026-12-07",

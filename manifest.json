@@ -8,11 +8,11 @@
     "notes": "Opravené krátke výpadky údajov v telefóne každých ~30 s (pri čítaní prístrojovky)."
   },
   "display": {
-    "version": 17,
-    "name": "0.2.1",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-17.bin",
-    "sha256": "bdee3dabf82c23b8ac6722be30571eb8d3106949dd1ee765c9ba0989a611006f",
-    "size": 1411760,
-    "notes": "Vlastná farba budíka z palety – presný odtieň aj HEX kód"
+    "version": 18,
+    "name": "0.2.2",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-18.bin",
+    "sha256": "cced0e39a61f2dc3e11694931c8a18c7d72111e8b23cd62b2abb23258b13122b",
+    "size": 1414240,
+    "notes": "Nová obrazovka Graf – bežiaca krivka posledných 10 sekúnd ako v appke Vlastná farba z palety"
   }
 }
