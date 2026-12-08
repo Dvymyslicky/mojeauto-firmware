@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 15,
-    "name": "0.2.11",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-15.bin",
-    "sha256": "597e3bf7f3dedde50560dba97e7450d3ec418b316a6928b755fb8a4699b71455",
-    "size": 1752896,
-    "notes": "Jednotka po každom naštartovaní sama prečíta chyby motora (len čítanie, keď auto stojí) – appka ich ukáže, aj keď telefón v aute nebol V Bluetooth sa jednotka ukazuje s kódom (MojeAuto-XXXX)"
+    "version": 16,
+    "name": "0.2.12",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-16.bin",
+    "sha256": "9417c0e699b00355c49ab7e1cc21a94efabd0ddeaff2e0d025f25a42f50ba645",
+    "size": 1764176,
+    "notes": "Záznam poruchy: jednotka si pamätá poslednú minútu a keď spozná poruchu (núdzový režim turba, zhasnutý motor, prehriatie, napätie, vypadnutý snímač, nová chyba pri štarte), uloží minútu pred a po a hneď prečíta chyby Appka si záznamy sama stiahne a po jazde ťa upozorní Spoľahlivejšie príkazy z appky pri pripojení"
   },
   "display": {
     "version": 27,
