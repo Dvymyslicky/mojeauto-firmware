@@ -1,6 +1,16 @@
 {
   "c3": [
     {
+      "version": 13,
+      "name": "0.2.9",
+      "date": "2026-12-08",
+      "items": [
+        "Skutočná záťaž motora (ako v aplikáciách cez ELM327) a plynový pedál aj pri VW diagnostike",
+        "Spánok: po vypnutí motora zaspí aj keď batéria drží 14 V, zobudí sa až keď napätie stúpne (naštartovanie)",
+        "Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
+      ]
+    },
+    {
       "version": 12,
       "name": "0.2.8",
       "date": "2026-12-08",
