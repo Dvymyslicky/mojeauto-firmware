@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 14,
-    "name": "0.2.10",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-14.bin",
-    "sha256": "523a157b5e66959cab17d411a0f848130fbac4a1ad4e30a497ad51c54f01c16e",
-    "size": 1751040,
-    "notes": "Spánok: po vypnutí motora zaspí aj keď batéria drží 14 V, zobudí sa až keď napätie stúpne (naštartovanie) Plynový pedál a odhad záťaže motora aj pri VW diagnostike Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
+    "version": 15,
+    "name": "0.2.11",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-15.bin",
+    "sha256": "597e3bf7f3dedde50560dba97e7450d3ec418b316a6928b755fb8a4699b71455",
+    "size": 1752896,
+    "notes": "Jednotka po každom naštartovaní sama prečíta chyby motora (len čítanie, keď auto stojí) – appka ich ukáže, aj keď telefón v aute nebol V Bluetooth sa jednotka ukazuje s kódom (MojeAuto-XXXX)"
   },
   "display": {
     "version": 27,

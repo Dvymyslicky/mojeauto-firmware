@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 15,
+      "name": "0.2.11",
+      "date": "2026-12-08",
+      "items": [
+        "Jednotka po každom naštartovaní sama prečíta chyby motora (len čítanie, keď auto stojí) – appka ich ukáže, aj keď telefón v aute nebol",
+        "V Bluetooth sa jednotka ukazuje s kódom (MojeAuto-XXXX)"
+      ]
+    },
+    {
       "version": 14,
       "name": "0.2.10",
       "date": "2026-12-08",
