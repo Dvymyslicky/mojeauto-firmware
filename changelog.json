@@ -108,6 +108,16 @@
   ],
   "display": [
     {
+      "version": 26,
+      "name": "0.2.10",
+      "date": "2026-12-08",
+      "items": [
+        "Otočenie displeja po 90° (nastavíš v appke)",
+        "Graf: hrubšia krivka s bodkou, bez mriežky, číslo bielou",
+        "Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
+      ]
+    },
+    {
       "version": 25,
       "name": "0.2.9",
       "date": "2026-12-08",
