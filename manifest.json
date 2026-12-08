@@ -8,11 +8,11 @@
     "notes": "Spánok: po vypnutí motora zaspí aj keď batéria drží 14 V, zobudí sa až keď napätie stúpne (naštartovanie) Plynový pedál a odhad záťaže motora aj pri VW diagnostike Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
   },
   "display": {
-    "version": 26,
-    "name": "0.2.10",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-26.bin",
-    "sha256": "81d44b44e72273cd136371dce23388b55ab4507b0b69c931d7f39ce790a1ff93",
-    "size": 1416816,
-    "notes": "Otočenie displeja po 90° (nastavíš v appke) Graf: hrubšia krivka s bodkou, bez mriežky, číslo bielou Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
+    "version": 27,
+    "name": "0.2.11",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-27.bin",
+    "sha256": "62765213f7351317ce66a3bd4d31622cba08e992b29e2368e7e8ef25c1f9e86a",
+    "size": 1417392,
+    "notes": "Otočenie displeja po 90° s plynulou animáciou (nastavíš v appke) Graf: hrubšia krivka s bodkou, bez mriežky, číslo bielou Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
   }
 }
