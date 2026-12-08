@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 11,
-    "name": "0.2.7",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-11.bin",
-    "sha256": "7530d0b4d3e6f452d340aa30e20a71e3ced3d3f3a9da4c301b50202882dad33c",
-    "size": 1750736,
-    "notes": "Záťaž motora sa ukazuje aj pri čítaní cez VW diagnostiku (odhad z množstva vstreku) Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
+    "version": 12,
+    "name": "0.2.8",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-12.bin",
+    "sha256": "d83f32951c618f6cf18b5c5c2b95965a91fe893757d252c7e39d2e507f622e6d",
+    "size": 1750752,
+    "notes": "Záťaž motora aj plynový pedál sa ukazujú aj pri čítaní cez VW diagnostiku (záťaž je odhad z množstva vstreku) Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
   },
   "display": {
     "version": 25,

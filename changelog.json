@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 12,
+      "name": "0.2.8",
+      "date": "2026-12-08",
+      "items": [
+        "Záťaž motora aj plynový pedál sa ukazujú aj pri čítaní cez VW diagnostiku (záťaž je odhad z množstva vstreku)",
+        "Modrá LED pri aktualizácii: bliká, po úspechu 3× preblikne, pri chybe 10× rýchlo zabliká"
+      ]
+    },
+    {
       "version": 11,
       "name": "0.2.7",
       "date": "2026-12-08",
