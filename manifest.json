@@ -11,8 +11,8 @@
     "version": 24,
     "name": "0.2.8",
     "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-24.bin",
-    "sha256": "629f0101312571602066821d6d293601a6cfb0d7d8b181161a528b9bf284c6bb",
-    "size": 1416832,
+    "sha256": "72b5da2db5f9efb1b0c3f78b9fe08efbfb98399ec8a31bc0325719c17127bd83",
+    "size": 1416608,
     "notes": "Graf: len krivka s bodkou, bez mriežky, číslo bielou Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
   }
 }
