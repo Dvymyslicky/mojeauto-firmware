@@ -70,6 +70,15 @@
   ],
   "display": [
     {
+      "version": 23,
+      "name": "0.2.7",
+      "date": "2026-12-08",
+      "items": [
+        "Graf: len krivka s bodkou na okraji kruhu",
+        "Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
+      ]
+    },
+    {
       "version": 21,
       "name": "0.2.5",
       "date": "2026-12-08",
