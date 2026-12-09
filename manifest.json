@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 20,
-    "name": "0.2.16",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-20.bin",
-    "sha256": "67c9190bf0bbfdc62118cb1a09073996cdae6396bd0655c2249c045a329440d8",
+    "version": 21,
+    "name": "0.2.17",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-21.bin",
+    "sha256": "4144af2b2b9f844824dd4e545f78a20209783acad3064ea6953c0505b5bff62b",
     "size": 1765824,
-    "notes": "Plynulejšie spojenie s telefónom: jednotka posiela len práve prečítané údaje motora, nie všetko pri každej vzorke – menej výpadkov palubovky v appke Keď Bluetooth na chvíľu nestíha, jednotka správu pošle znova namiesto toho, aby sa stratila Počas nahrávania jazdy číta všetky údaje motora častejšie, aby sa dali prehrať v appke Jednotka appke povie, prečo sa naposledy reštartovala – rýchlejšie hľadanie porúch"
+    "notes": "Opravená aktualizácia cez Bluetooth: jednotka ju už náhodne nezruší uprostred prenosu (predtým sa zasekla napr. pri 36 % alebo 70 %) Plynulejšie spojenie s telefónom: jednotka posiela len práve prečítané údaje motora – menej výpadkov palubovky v appke Keď Bluetooth na chvíľu nestíha, jednotka správu pošle znova namiesto toho, aby sa stratila Počas nahrávania jazdy číta všetky údaje motora častejšie, aby sa dali prehrať v appke Jednotka appke povie, prečo sa naposledy reštartovala"
   },
   "display": {
     "version": 27,
