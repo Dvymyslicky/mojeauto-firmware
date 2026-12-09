@@ -1,6 +1,14 @@
 {
   "c3": [
     {
+      "version": 17,
+      "name": "0.2.13",
+      "date": "2026-12-09",
+      "items": [
+        "Spojenie s telefónom vydrží krátke výpadky rádia – palubovka v appke sa už nezasekne na sekundu každých pár minút"
+      ]
+    },
+    {
       "version": 16,
       "name": "0.2.12",
       "date": "2026-12-08",

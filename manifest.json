@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 16,
-    "name": "0.2.12",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-16.bin",
-    "sha256": "9417c0e699b00355c49ab7e1cc21a94efabd0ddeaff2e0d025f25a42f50ba645",
-    "size": 1764176,
-    "notes": "Záznam poruchy: jednotka si pamätá poslednú minútu a keď spozná poruchu (núdzový režim turba, zhasnutý motor, prehriatie, napätie, vypadnutý snímač, nová chyba pri štarte), uloží minútu pred a po a hneď prečíta chyby Appka si záznamy sama stiahne a po jazde ťa upozorní Spoľahlivejšie príkazy z appky pri pripojení"
+    "version": 17,
+    "name": "0.2.13",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-17.bin",
+    "sha256": "24e4bee1de4d41acc6b3bcec1e4a7e12e84ff881de7ad0705ba0ba4e043396dc",
+    "size": 1764464,
+    "notes": "Spojenie s telefónom vydrží krátke výpadky rádia – palubovka v appke sa už nezasekne na sekundu každých pár minút"
   },
   "display": {
     "version": 27,
