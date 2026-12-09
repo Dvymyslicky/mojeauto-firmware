@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 17,
-    "name": "0.2.13",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-17.bin",
-    "sha256": "24e4bee1de4d41acc6b3bcec1e4a7e12e84ff881de7ad0705ba0ba4e043396dc",
-    "size": 1764464,
-    "notes": "Spojenie s telefónom vydrží krátke výpadky rádia – palubovka v appke sa už nezasekne na sekundu každých pár minút"
+    "version": 18,
+    "name": "0.2.14",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-18.bin",
+    "sha256": "21887e81ffbb002421a281bd81aa6c52c9ed209ba815722a930b105531fb03a7",
+    "size": 1765312,
+    "notes": "Plynulejšie spojenie s telefónom: jednotka posiela len práve prečítané údaje motora, nie všetko pri každej vzorke – menej výpadkov palubovky v appke Počas nahrávania jazdy číta všetky údaje motora častejšie, aby sa dali prehrať v appke"
   },
   "display": {
     "version": 27,

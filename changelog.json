@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 18,
+      "name": "0.2.14",
+      "date": "2026-12-09",
+      "items": [
+        "Plynulejšie spojenie s telefónom: jednotka posiela len práve prečítané údaje motora, nie všetko pri každej vzorke – menej výpadkov palubovky v appke",
+        "Počas nahrávania jazdy číta všetky údaje motora častejšie, aby sa dali prehrať v appke"
+      ]
+    },
+    {
       "version": 17,
       "name": "0.2.13",
       "date": "2026-12-09",
