@@ -1,6 +1,16 @@
 {
   "c3": [
     {
+      "version": 19,
+      "name": "0.2.15",
+      "date": "2026-12-09",
+      "items": [
+        "Plynulejšie spojenie s telefónom: jednotka posiela len práve prečítané údaje motora, nie všetko pri každej vzorke – menej výpadkov palubovky v appke",
+        "Keď Bluetooth na chvíľu nestíha, jednotka správu pošle znova namiesto toho, aby sa stratila",
+        "Počas nahrávania jazdy číta všetky údaje motora častejšie, aby sa dali prehrať v appke"
+      ]
+    },
+    {
       "version": 18,
       "name": "0.2.14",
       "date": "2026-12-09",
