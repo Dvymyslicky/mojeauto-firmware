@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 22,
+      "name": "0.2.18",
+      "date": "2026-12-10",
+      "items": [
+        "Otáčky a rýchlosť sa už nezaseknú na ~11 s, keď motor raz neodpovie – jednotka spojenie s motorom obnoví do 1 s",
+        "Jednotka hlási appke, koľkokrát a prečo musela spojenie s motorom obnoviť (záznam jazdy)"
+      ]
+    },
+    {
       "version": 21,
       "name": "0.2.17",
       "date": "2026-12-09",
