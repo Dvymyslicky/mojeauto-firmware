@@ -8,11 +8,11 @@
     "notes": "Otáčky a rýchlosť sa už nezaseknú na ~11 s, keď motor raz neodpovie – jednotka spojenie s motorom obnoví do 1 s Jednotka hlási appke, koľkokrát a prečo musela spojenie s motorom obnoviť (záznam jazdy)"
   },
   "display": {
-    "version": 27,
-    "name": "0.2.11",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-27.bin",
-    "sha256": "62765213f7351317ce66a3bd4d31622cba08e992b29e2368e7e8ef25c1f9e86a",
-    "size": 1417392,
-    "notes": "Otočenie displeja po 90° s plynulou animáciou (nastavíš v appke) Graf: hrubšia krivka s bodkou, bez mriežky, číslo bielou Rýchlejšie nahrávanie fotiek, videa a aktualizácií (Wi-Fi sa počas prenosu vypne)"
+    "version": 28,
+    "name": "0.2.12",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-28.bin",
+    "sha256": "3faa212c8ed338718c28969104a8204894a0d6b6f81ab6ec1e7ba01b9f49a23b",
+    "size": 1420240,
+    "notes": "Varovania: keď motor beží a hodnota prejde hranicu (teplota, batéria, turbo…), displej sa rozsvieti načerveno cez celú obrazovku Ťuknutím varovanie zavrieš, kým trvá, ostane pulzujúci červený okraj so štítkom Hranice nastavíš v appke (Auto → Varovania), budíky podľa nich farbia červenú zónu"
   }
 }
