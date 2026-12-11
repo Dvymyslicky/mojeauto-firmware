@@ -1,18 +1,18 @@
 {
   "c3": {
-    "version": 23,
-    "name": "0.2.19",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-23.bin",
-    "sha256": "80d23428b84577db34f3c9c97d9fed0f28413653be0d53ff2528131e42bd28e0",
-    "size": 1779296,
-    "notes": "Hudba z telefónu: jednotka sa raz spáruje s iPhonom a číta, čo práve hrá – Spotify, YouTube Music, Apple Music aj podcasty Tlačidlá na displeji ovládajú prehrávanie v telefóne: predchádzajúca, play/pauza, ďalšia Obal albumu z appky posiela na displej"
+    "version": 24,
+    "name": "0.2.20",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-24.bin",
+    "sha256": "f4280701c2647c1a0b46e7b4c34c8ca565d1dd81ba87a62e965694d6b4970d49",
+    "size": 1779808,
+    "notes": "Tlačidlo play/pauza na displeji už nepreblikne – jednotka počká, kým iPhone zmenu potvrdí Kruh s priebehom pri novej skladbe začne od nuly, nepreskakuje Obal albumu ide na displej rýchlejšie Pri hudbe Wi-Fi počúva o polovicu menej, viac rádia zostane údajom z auta pre telefón Prvé párovanie s iPhonom: Wi-Fi sa prestaví až po spárovaní (menej odpojení)"
   },
   "display": {
-    "version": 29,
-    "name": "0.2.13",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-29.bin",
-    "sha256": "291148cf64806fce4925e9dea8b09878ed58694bdd36ec67aa183608ee533f24",
-    "size": 1429776,
-    "notes": "Nová obrazovka Hudba: názov skladby, interpret a obal albumu ako pozadie Tlačidlá predchádzajúca, play/pauza a ďalšia ovládajú prehrávanie v telefóne Priebeh skladby po obvode displeja"
+    "version": 30,
+    "name": "0.2.14",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-30.bin",
+    "sha256": "4b7e72211203af9a8d0766994d514b53c5ae057093e4093a793430f92b75d377",
+    "size": 1430288,
+    "notes": "Obal albumu sa objaví postupne, pri novej skladbe sa starý plynule stratí a nový prelínaním ukáže"
   }
 }
