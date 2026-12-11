@@ -1,6 +1,14 @@
 {
   "c3": [
     {
+      "version": 27,
+      "name": "0.2.23",
+      "date": "2026-12-11",
+      "items": [
+        "Keď skladba v iPhone na chvíľu zmizne a vráti sa tá istá (napr. YouTube Music pri prepínaní), kruh s priebehom neskočí na začiatok"
+      ]
+    },
+    {
       "version": 26,
       "name": "0.2.22",
       "date": "2026-12-11",
@@ -223,6 +231,15 @@
     }
   ],
   "display": [
+    {
+      "version": 33,
+      "name": "0.2.17",
+      "date": "2026-12-11",
+      "items": [
+        "Bodky hore (ktorá obrazovka) pri posúvaní obrazoviek ostanú na mieste – posunie sa len zvýraznená",
+        "Kruh s priebehom hudby necúvne o kúsok pri pauze (YouTube Music hlási čas mierne pozadu) – postojí, kým ho čas dobehne"
+      ]
+    },
     {
       "version": 32,
       "name": "0.2.16",
