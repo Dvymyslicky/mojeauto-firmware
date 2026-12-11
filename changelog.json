@@ -1,6 +1,16 @@
 {
   "c3": [
     {
+      "version": 28,
+      "name": "0.2.24",
+      "date": "2026-12-11",
+      "items": [
+        "Autá s bežným OBD (napr. Volvo): jednotka sa pýta len motora a najviac ~20-krát za sekundu, ako bežná OBD čítačka",
+        "Predtým sa pýtala všetkých riadiacich jednotiek stovky ráz za sekundu – Volvo to hlásilo ako chybu zbernice (U0001, U0140) a rozsvietilo kontrolku motora",
+        "Octavie sa to netýka"
+      ]
+    },
+    {
       "version": 27,
       "name": "0.2.23",
       "date": "2026-12-11",

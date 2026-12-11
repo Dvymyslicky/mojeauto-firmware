@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 27,
-    "name": "0.2.23",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-27.bin",
-    "sha256": "d642a502a5f10a1b8fe51a45c2ce89f3010ccef7a14773d36469de6dcec21b2e",
-    "size": 1780528,
-    "notes": "Keď skladba v iPhone na chvíľu zmizne a vráti sa tá istá (napr. YouTube Music pri prepínaní), kruh s priebehom neskočí na začiatok"
+    "version": 28,
+    "name": "0.2.24",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-28.bin",
+    "sha256": "e59cd81f4f2c069af334111358d4240301e95bcf0017c829925a2e551d70d362",
+    "size": 1781168,
+    "notes": "Autá s bežným OBD (napr. Volvo): jednotka sa pýta len motora a najviac ~20-krát za sekundu, ako bežná OBD čítačka Predtým sa pýtala všetkých riadiacich jednotiek stovky ráz za sekundu – Volvo to hlásilo ako chybu zbernice (U0001, U0140) a rozsvietilo kontrolku motora Octavie sa to netýka"
   },
   "display": {
     "version": 33,
