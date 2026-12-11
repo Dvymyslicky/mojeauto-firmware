@@ -1,18 +1,18 @@
 {
   "c3": {
-    "version": 25,
-    "name": "0.2.21",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-25.bin",
-    "sha256": "41c2c42ff3fcfcacd567bee9584f4864b0b344a8f6611462eaa80fdf3476eb8e",
-    "size": 1780224,
-    "notes": "Kruh s priebehom pri novej skladbe neskočí na starý čas – ak iPhone pošle ešte čas predošlej skladby, jednotka počká na správny"
+    "version": 26,
+    "name": "0.2.22",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-26.bin",
+    "sha256": "fcd8f1403355b92df5665121ec3a1b31a0f8d922d9c75e28e71c16c1b3c60358",
+    "size": 1780208,
+    "notes": "Kruh s priebehom pri ťuknutí na play/pauzu neposkočí – tlačidlo sa zmení hneď, čas sa zastaví či rozbehne, až keď iPhone naozaj zastaví alebo pustí"
   },
   "display": {
-    "version": 31,
-    "name": "0.2.15",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-31.bin",
-    "sha256": "55fc55eab23f3f69a8a5ca7d1850862efb28be88dc5b87118e5e7b22b37092a5",
-    "size": 1430448,
-    "notes": "Kruh s priebehom sa pri pauze, pustení aj novej skladbe plynulo dosunie, neskáče"
+    "version": 32,
+    "name": "0.2.16",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-32.bin",
+    "sha256": "009f2c0bfda742ff893e7ab2e0dcb9c990bb1a35df2337345ab2bc7f8669eef8",
+    "size": 1431120,
+    "notes": "Kruh s priebehom ide podľa toho, či iPhone naozaj hrá (s jednotkou 0.2.22) – pri pauze a pustení neposkočí"
   }
 }

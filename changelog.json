@@ -1,6 +1,14 @@
 {
   "c3": [
     {
+      "version": 26,
+      "name": "0.2.22",
+      "date": "2026-12-11",
+      "items": [
+        "Kruh s priebehom pri ťuknutí na play/pauzu neposkočí – tlačidlo sa zmení hneď, čas sa zastaví či rozbehne, až keď iPhone naozaj zastaví alebo pustí"
+      ]
+    },
+    {
       "version": 25,
       "name": "0.2.21",
       "date": "2026-12-11",
@@ -215,6 +223,14 @@
     }
   ],
   "display": [
+    {
+      "version": 32,
+      "name": "0.2.16",
+      "date": "2026-12-11",
+      "items": [
+        "Kruh s priebehom ide podľa toho, či iPhone naozaj hrá (s jednotkou 0.2.22) – pri pauze a pustení neposkočí"
+      ]
+    },
     {
       "version": 31,
       "name": "0.2.15",
