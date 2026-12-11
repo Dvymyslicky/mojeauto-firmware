@@ -1,6 +1,16 @@
 {
   "c3": [
     {
+      "version": 23,
+      "name": "0.2.19",
+      "date": "2026-12-11",
+      "items": [
+        "Hudba z telefónu: jednotka sa raz spáruje s iPhonom a číta, čo práve hrá – Spotify, YouTube Music, Apple Music aj podcasty",
+        "Tlačidlá na displeji ovládajú prehrávanie v telefóne: predchádzajúca, play/pauza, ďalšia",
+        "Obal albumu z appky posiela na displej"
+      ]
+    },
+    {
       "version": 22,
       "name": "0.2.18",
       "date": "2026-12-10",
@@ -185,6 +195,16 @@
     }
   ],
   "display": [
+    {
+      "version": 29,
+      "name": "0.2.13",
+      "date": "2026-12-11",
+      "items": [
+        "Nová obrazovka Hudba: názov skladby, interpret a obal albumu ako pozadie",
+        "Tlačidlá predchádzajúca, play/pauza a ďalšia ovládajú prehrávanie v telefóne",
+        "Priebeh skladby po obvode displeja"
+      ]
+    },
     {
       "version": 28,
       "name": "0.2.12",

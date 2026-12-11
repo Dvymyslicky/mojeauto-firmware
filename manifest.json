@@ -1,18 +1,18 @@
 {
   "c3": {
-    "version": 22,
-    "name": "0.2.18",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-22.bin",
-    "sha256": "c518af5d3cea517d704fa35aad1f734961bbf7c5e0d34cd8c923c8cd06f1580b",
-    "size": 1766480,
-    "notes": "Otáčky a rýchlosť sa už nezaseknú na ~11 s, keď motor raz neodpovie – jednotka spojenie s motorom obnoví do 1 s Jednotka hlási appke, koľkokrát a prečo musela spojenie s motorom obnoviť (záznam jazdy)"
+    "version": 23,
+    "name": "0.2.19",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-23.bin",
+    "sha256": "80d23428b84577db34f3c9c97d9fed0f28413653be0d53ff2528131e42bd28e0",
+    "size": 1779296,
+    "notes": "Hudba z telefónu: jednotka sa raz spáruje s iPhonom a číta, čo práve hrá – Spotify, YouTube Music, Apple Music aj podcasty Tlačidlá na displeji ovládajú prehrávanie v telefóne: predchádzajúca, play/pauza, ďalšia Obal albumu z appky posiela na displej"
   },
   "display": {
-    "version": 28,
-    "name": "0.2.12",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-28.bin",
-    "sha256": "3faa212c8ed338718c28969104a8204894a0d6b6f81ab6ec1e7ba01b9f49a23b",
-    "size": 1420240,
-    "notes": "Varovania: keď motor beží a hodnota prejde hranicu (teplota, batéria, turbo…), displej sa rozsvieti načerveno cez celú obrazovku Ťuknutím varovanie zavrieš, kým trvá, ostane pulzujúci červený okraj so štítkom Hranice nastavíš v appke (Auto → Varovania), budíky podľa nich farbia červenú zónu"
+    "version": 29,
+    "name": "0.2.13",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-29.bin",
+    "sha256": "291148cf64806fce4925e9dea8b09878ed58694bdd36ec67aa183608ee533f24",
+    "size": 1429776,
+    "notes": "Nová obrazovka Hudba: názov skladby, interpret a obal albumu ako pozadie Tlačidlá predchádzajúca, play/pauza a ďalšia ovládajú prehrávanie v telefóne Priebeh skladby po obvode displeja"
   }
 }
