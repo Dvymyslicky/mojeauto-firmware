@@ -1,6 +1,14 @@
 {
   "c3": [
     {
+      "version": 25,
+      "name": "0.2.21",
+      "date": "2026-12-11",
+      "items": [
+        "Kruh s priebehom pri novej skladbe neskočí na starý čas – ak iPhone pošle ešte čas predošlej skladby, jednotka počká na správny"
+      ]
+    },
+    {
       "version": 24,
       "name": "0.2.20",
       "date": "2026-12-11",
@@ -207,6 +215,14 @@
     }
   ],
   "display": [
+    {
+      "version": 31,
+      "name": "0.2.15",
+      "date": "2026-12-11",
+      "items": [
+        "Kruh s priebehom sa pri pauze, pustení aj novej skladbe plynulo dosunie, neskáče"
+      ]
+    },
     {
       "version": 30,
       "name": "0.2.14",
