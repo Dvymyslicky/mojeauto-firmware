@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 29,
-    "name": "0.2.25",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-29.bin",
-    "sha256": "87792fd49ddaef2d9155d68f144f236c99afebd2effeabf1a6f977c68db5e40a",
-    "size": 1783088,
-    "notes": "Správa o pripojení k autu pre appku: zbernica, čo jednotka skúšala (VW, OBD 11/29-bit, K-line), motor, chyby na zbernici Strážca: keď zbernica cudzieho auta začne hlásiť chyby, jednotka sama prestane posielať dotazy (znova skúsi o 30 min) Autá s bežným OBD: dotazy len motoru, ~20 za sekundu"
+    "version": 30,
+    "name": "0.2.26",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-30.bin",
+    "sha256": "c88c97b8d09903f4a16bb184ea410ca82d18a8d5196749a5120b70ad551fd280",
+    "size": 1785168,
+    "notes": "Vymazanie chýb z appky (Stav auta → Vymazať chyby): Octavia a VW cez VW diagnostiku, ostatné autá cez štandardné OBD (motor aj prevodovka) Jednotka chyby vymaže len na tvoj pokyn a hneď ich znova prečíta – ak porucha trvá, ukáže, že sa vrátili"
   },
   "display": {
     "version": 33,

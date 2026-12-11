@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 30,
+      "name": "0.2.26",
+      "date": "2026-12-11",
+      "items": [
+        "Vymazanie chýb z appky (Stav auta → Vymazať chyby): Octavia a VW cez VW diagnostiku, ostatné autá cez štandardné OBD (motor aj prevodovka)",
+        "Jednotka chyby vymaže len na tvoj pokyn a hneď ich znova prečíta – ak porucha trvá, ukáže, že sa vrátili"
+      ]
+    },
+    {
       "version": 29,
       "name": "0.2.25",
       "date": "2026-12-11",
