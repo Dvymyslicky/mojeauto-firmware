@@ -1,6 +1,17 @@
 {
   "c3": [
     {
+      "version": 31,
+      "name": "0.2.27",
+      "date": "2026-12-13",
+      "items": [
+        "Keď sa počas jazdy stratí spojenie s telefónom, jednotka ho sama obnoví: znova spustí Bluetooth a ak to nepomôže, do minúty a pol sa reštartuje (predtým sa ozvala až po vypnutí motora)",
+        "Zaseknutý program sa po 40 sekundách sám reštartuje",
+        "Jednotka si pamätá posledných 48 udalostí (výpadky, reštarty, pády) a appka si ich prečíta – podľa toho sa dá nájsť príčina",
+        "Keby nová verzia po aktualizácii padala, jednotka sa sama vráti k predošlej"
+      ]
+    },
+    {
       "version": 30,
       "name": "0.2.26",
       "date": "2026-12-11",

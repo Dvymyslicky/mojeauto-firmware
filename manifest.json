@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 30,
-    "name": "0.2.26",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-30.bin",
-    "sha256": "c88c97b8d09903f4a16bb184ea410ca82d18a8d5196749a5120b70ad551fd280",
-    "size": 1785168,
-    "notes": "Vymazanie chýb z appky (Stav auta → Vymazať chyby): Octavia a VW cez VW diagnostiku, ostatné autá cez štandardné OBD (motor aj prevodovka) Jednotka chyby vymaže len na tvoj pokyn a hneď ich znova prečíta – ak porucha trvá, ukáže, že sa vrátili"
+    "version": 31,
+    "name": "0.2.27",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-31.bin",
+    "sha256": "6d3da0386035b80fa20cee54d4789554b3f38961618ef50498bc93927cda2442",
+    "size": 1790816,
+    "notes": "Keď sa počas jazdy stratí spojenie s telefónom, jednotka ho sama obnoví: znova spustí Bluetooth a ak to nepomôže, do minúty a pol sa reštartuje (predtým sa ozvala až po vypnutí motora) Zaseknutý program sa po 40 sekundách sám reštartuje Jednotka si pamätá posledných 48 udalostí (výpadky, reštarty, pády) a appka si ich prečíta – podľa toho sa dá nájsť príčina Keby nová verzia po aktualizácii padala, jednotka sa sama vráti k predošlej"
   },
   "display": {
     "version": 33,
