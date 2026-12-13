@@ -1,12 +1,12 @@
 {
   "c3": {
-    "version": 36,
-    "name": "0.2.32",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-36.bin",
-    "sha256": "b8f56ef55edbc855d5329afb940438c01bc760608e958e736d6a0df262888dc4",
-    "size": 1801920,
-    "sig": "wqZq2JTGQhJb3ye6XbtqOO1jp0FdbxVIMvEsyvnIrNJjgEpJRN/onCPfSfBzJ6b7kxMbGVvac/i3GWf4Z0FBRQ==",
-    "notes": "Jednotka poslúcha len spárované telefóny. Prvý telefón sa spáruje sám, ďalší povolíš v Auto → Jednotka v aute Nový firmvér prijme, len keď je podpísaný Motor už nevypadáva, keď sa stretnú dve správy naraz Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá Wi-Fi má v každej jednotke iné heslo"
+    "version": 37,
+    "name": "0.2.33",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-37.bin",
+    "sha256": "5c7d20748446495a165253cd227570666c12e5f2b1904cabc74fd14e438f9b61",
+    "size": 1808256,
+    "sig": "7mX6YazSkS5aEDQwz+nJ/BwJF3tHmRs3WwD9xLKIT9jQm8VO3GsO6o534K8sR7l+QR1U7a/0Zw/m7Ghr4nOonw==",
+    "notes": "Ďalšie verzie sa do jednotky stiahnu samy počas jazdy, údaje z auta idú ďalej Keď sa jazda skončí skôr, nabudúce sa pokračuje tam, kde sa prestalo Po stiahnutí sa jednotka reštartuje, najradšej keď auto stojí Po reštarte sa údaje z motora vrátia skôr"
   },
   "display": {
     "version": 34,
@@ -14,7 +14,7 @@
     "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-34.bin",
     "sha256": "d53b28701cd970eb5c266f305aad810c120d7f67046620c79e5e6f5d68a6d6f3",
     "size": 1441568,
-    "sig": "92Fpul7crIgiHKaErOWwjI8csPz2pWbwIwqSGusgzGggTx7fVvIiIzKC11Xq7aEM5HoRYXlTLS+HavfybLh6qw==",
+    "sig": "oYKpAKOtYPq04GonZQ7Zwa071cuKdQPzUp9IJxFLrPKZYVCAD9jqXhlKohcfpGug91SQRY0gL6dwXnoUA2QQUQ==",
     "notes": "Displej poslúcha len spárované telefóny Nový firmvér prijme, len keď je podpísaný Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá"
   }
 }

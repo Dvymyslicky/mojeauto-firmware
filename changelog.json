@@ -1,6 +1,17 @@
 {
   "c3": [
     {
+      "version": 37,
+      "name": "0.2.33",
+      "date": "2026-12-13",
+      "items": [
+        "Ďalšie verzie sa do jednotky stiahnu samy počas jazdy, údaje z auta idú ďalej",
+        "Keď sa jazda skončí skôr, nabudúce sa pokračuje tam, kde sa prestalo",
+        "Po stiahnutí sa jednotka reštartuje, najradšej keď auto stojí",
+        "Po reštarte sa údaje z motora vrátia skôr"
+      ]
+    },
+    {
       "version": 36,
       "name": "0.2.32",
       "date": "2026-12-13",
