@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 34,
-    "name": "0.2.30",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-34.bin",
-    "sha256": "0c6e42d17e06339f3d0c527b749f3780bd4669a859209df1789226928a2f3948",
-    "size": 1791952,
-    "notes": "Jednotka už nehlási pokazený snímač teploty, keď motor len vychladol počas státia Záznam poruchy začína vždy od naštartovania, nemieša staré hodnoty spred zastávky"
+    "version": 35,
+    "name": "0.2.31",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-35.bin",
+    "sha256": "408f1b09339bbd582384b9ca7cce35e2e44fb8aff4cf6f1f30e232a43872a9ad",
+    "size": 1792592,
+    "notes": "Jednotka nehlási poruchu pri štartovaní a hneď po ňom, keď sa hodnoty len ustaľujú Chyby dvoch rôznych áut sa už neporovnávajú medzi sebou Nepotvrdené chyby sa neukladajú ako porucha"
   },
   "display": {
     "version": 33,

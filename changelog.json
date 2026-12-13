@@ -1,6 +1,16 @@
 {
   "c3": [
     {
+      "version": 35,
+      "name": "0.2.31",
+      "date": "2026-12-13",
+      "items": [
+        "Jednotka nehlási poruchu pri štartovaní a hneď po ňom, keď sa hodnoty len ustaľujú",
+        "Chyby dvoch rôznych áut sa už neporovnávajú medzi sebou",
+        "Nepotvrdené chyby sa neukladajú ako porucha"
+      ]
+    },
+    {
       "version": 34,
       "name": "0.2.30",
       "date": "2026-12-13",
