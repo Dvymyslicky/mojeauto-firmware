@@ -1,18 +1,20 @@
 {
   "c3": {
-    "version": 35,
-    "name": "0.2.31",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-35.bin",
-    "sha256": "408f1b09339bbd582384b9ca7cce35e2e44fb8aff4cf6f1f30e232a43872a9ad",
-    "size": 1792592,
-    "notes": "Jednotka nehlási poruchu pri štartovaní a hneď po ňom, keď sa hodnoty len ustaľujú Chyby dvoch rôznych áut sa už neporovnávajú medzi sebou Nepotvrdené chyby sa neukladajú ako porucha"
+    "version": 36,
+    "name": "0.2.32",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-36.bin",
+    "sha256": "b8f56ef55edbc855d5329afb940438c01bc760608e958e736d6a0df262888dc4",
+    "size": 1801920,
+    "sig": "wqZq2JTGQhJb3ye6XbtqOO1jp0FdbxVIMvEsyvnIrNJjgEpJRN/onCPfSfBzJ6b7kxMbGVvac/i3GWf4Z0FBRQ==",
+    "notes": "Jednotka poslúcha len spárované telefóny. Prvý telefón sa spáruje sám, ďalší povolíš v Auto → Jednotka v aute Nový firmvér prijme, len keď je podpísaný Motor už nevypadáva, keď sa stretnú dve správy naraz Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá Wi-Fi má v každej jednotke iné heslo"
   },
   "display": {
-    "version": 33,
-    "name": "0.2.17",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-33.bin",
-    "sha256": "6886add8eb7e4936c9612f6aec0d22612573bc750b890e703cbcdd2288b86556",
-    "size": 1431824,
-    "notes": "Bodky hore (ktorá obrazovka) pri posúvaní obrazoviek ostanú na mieste – posunie sa len zvýraznená Kruh s priebehom hudby necúvne o kúsok pri pauze (YouTube Music hlási čas mierne pozadu) – postojí, kým ho čas dobehne"
+    "version": 34,
+    "name": "0.2.18",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/display-34.bin",
+    "sha256": "d53b28701cd970eb5c266f305aad810c120d7f67046620c79e5e6f5d68a6d6f3",
+    "size": 1441568,
+    "sig": "92Fpul7crIgiHKaErOWwjI8csPz2pWbwIwqSGusgzGggTx7fVvIiIzKC11Xq7aEM5HoRYXlTLS+HavfybLh6qw==",
+    "notes": "Displej poslúcha len spárované telefóny Nový firmvér prijme, len keď je podpísaný Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá"
   }
 }

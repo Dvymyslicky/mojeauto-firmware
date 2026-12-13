@@ -1,6 +1,18 @@
 {
   "c3": [
     {
+      "version": 36,
+      "name": "0.2.32",
+      "date": "2026-12-13",
+      "items": [
+        "Jednotka poslúcha len spárované telefóny. Prvý telefón sa spáruje sám, ďalší povolíš v Auto → Jednotka v aute",
+        "Nový firmvér prijme, len keď je podpísaný",
+        "Motor už nevypadáva, keď sa stretnú dve správy naraz",
+        "Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá",
+        "Wi-Fi má v každej jednotke iné heslo"
+      ]
+    },
+    {
       "version": 35,
       "name": "0.2.31",
       "date": "2026-12-13",
@@ -308,6 +320,16 @@
     }
   ],
   "display": [
+    {
+      "version": 34,
+      "name": "0.2.18",
+      "date": "2026-12-13",
+      "items": [
+        "Displej poslúcha len spárované telefóny",
+        "Nový firmvér prijme, len keď je podpísaný",
+        "Ak sa nová verzia s telefónom nedohovorí, vráti sa predošlá"
+      ]
+    },
     {
       "version": 33,
       "name": "0.2.17",
