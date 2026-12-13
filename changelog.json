@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 32,
+      "name": "0.2.28",
+      "date": "2026-12-13",
+      "items": [
+        "Nová verzia sa po nahratí už nezahodí po jedinom reštarte (stačil aj krátky výpadok napájania) – k predošlej sa jednotka vráti, až keď nová trikrát za sebou spadne",
+        "Obsahuje všetko z 0.2.27: jednotka sama obnoví stratené spojenie s telefónom, zaseknutý program sa po 40 sekundách reštartuje a appka si prečíta záznam výpadkov"
+      ]
+    },
+    {
       "version": 31,
       "name": "0.2.27",
       "date": "2026-12-13",
