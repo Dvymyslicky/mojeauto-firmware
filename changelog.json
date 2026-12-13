@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 33,
+      "name": "0.2.29",
+      "date": "2026-12-13",
+      "items": [
+        "Opravené zaseknutie jednotky hneď po pripojení telefónu: pýtala si iné nastavenie Bluetooth práve vtedy, keď ho menil aj iPhone. Preto sa po prvom nahratí 0.2.27 vrátila stará verzia",
+        "Dlhší časový limit spojenia si vypýta až po 6 sekundách pokoja a iPhone zmenu vykoná sám"
+      ]
+    },
+    {
       "version": 32,
       "name": "0.2.28",
       "date": "2026-12-13",
