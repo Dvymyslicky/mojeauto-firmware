@@ -1,11 +1,11 @@
 {
   "c3": {
-    "version": 33,
-    "name": "0.2.29",
-    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-33.bin",
-    "sha256": "209608f870bdfae7eba9491a44e3a69cfa66a1223fe430bfcb8deadfdb26d04d",
-    "size": 1791840,
-    "notes": "Opravené zaseknutie jednotky hneď po pripojení telefónu: pýtala si iné nastavenie Bluetooth práve vtedy, keď ho menil aj iPhone. Preto sa po prvom nahratí 0.2.27 vrátila stará verzia Dlhší časový limit spojenia si vypýta až po 6 sekundách pokoja a iPhone zmenu vykoná sám"
+    "version": 34,
+    "name": "0.2.30",
+    "url": "https://raw.githubusercontent.com/Dvymyslicky/mojeauto-firmware/main/c3-34.bin",
+    "sha256": "0c6e42d17e06339f3d0c527b749f3780bd4669a859209df1789226928a2f3948",
+    "size": 1791952,
+    "notes": "Jednotka už nehlási pokazený snímač teploty, keď motor len vychladol počas státia Záznam poruchy začína vždy od naštartovania, nemieša staré hodnoty spred zastávky"
   },
   "display": {
     "version": 33,

@@ -1,6 +1,15 @@
 {
   "c3": [
     {
+      "version": 34,
+      "name": "0.2.30",
+      "date": "2026-12-13",
+      "items": [
+        "Jednotka už nehlási pokazený snímač teploty, keď motor len vychladol počas státia",
+        "Záznam poruchy začína vždy od naštartovania, nemieša staré hodnoty spred zastávky"
+      ]
+    },
+    {
       "version": 33,
       "name": "0.2.29",
       "date": "2026-12-13",
